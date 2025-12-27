@@ -1,0 +1,32 @@
+{
+    "compilerOptions": {
+        "module": "commonjs",
+        "target": "es2019",
+        "lib": [
+            "es2019"
+        ],
+        "declaration": true,
+        "removeComments": true,
+        "noImplicitAny": true,
+        "outDir": "dist",
+        "baseUrl": ".",
+        "esModuleInterop": true,
+        "skipLibCheck": true,
+        "forceConsistentCasingInFileNames": true,
+        "typeRoots": [
+            "./node_modules/@types"
+        ],
+        "types": [
+            "node"
+        ],
+        "rootDir": "."
+    },
+    "include": [
+        "nodes/**/*.ts",
+        "index.ts"
+    ],
+    "exclude": [
+        "**/node_modules",
+        "../node_modules"
+    ]
+}

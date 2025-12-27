@@ -1,0 +1,31 @@
+{
+    "name": "n8n-nodes-toon-format-parser",
+    "version": "1.0.0",
+    "description": "n8n node for TOON format parsing and encoding",
+    "main": "dist/index.js",
+    "scripts": {
+        "build": "tsc",
+        "prepublishOnly": "npm run build"
+    },
+    "keywords": [
+        "n8n-community-node-package",
+        "toon",
+        "parser"
+    ],
+    "n8n": {
+        "nodes": [
+            "dist/nodes/ToonParser/ToonParser.node.js"
+        ]
+    },
+    "dependencies": {
+        "toon-format-parser": "file:.."
+    },
+    "devDependencies": {
+        "@types/node": "^18.16.0",
+        "n8n-workflow": "^2.2.1",
+        "typescript": "^5.3.3"
+    },
+    "peerDependencies": {
+        "n8n-workflow": "*"
+    }
+}
