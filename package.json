@@ -1,6 +1,6 @@
 {
     "name": "n8n-nodes-toon-format-parser",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "description": "n8n node for TOON format parsing and encoding",
     "main": "dist/index.js",
     "author": "John Paez",
