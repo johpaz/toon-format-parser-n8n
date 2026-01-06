@@ -1,0 +1,4 @@
+{
+    "node": "dist/nodes/ToonParser/ToonParser.node.js",
+    "nodeIcon": "dist/nodes/ToonParser/toon.png"
+}

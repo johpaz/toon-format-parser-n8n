@@ -1,9 +1,9 @@
 {
     "compilerOptions": {
         "module": "commonjs",
-        "target": "es2019",
+        "target": "ES2022",
         "lib": [
-            "es2019"
+            "ES2022"
         ],
         "declaration": true,
         "removeComments": true,

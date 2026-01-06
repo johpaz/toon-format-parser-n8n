@@ -10,7 +10,7 @@ export class ToonParser implements INodeType {
     description: INodeTypeDescription = {
         displayName: 'TOON Parser',
         name: 'toonParser',
-        icon: 'fa:exchange-alt',
+        icon: 'file:toon.png',
         group: ['transform'],
         version: 1,
         description: 'Parse and Encode TOON format data',

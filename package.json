@@ -3,6 +3,12 @@
     "version": "1.0.0",
     "description": "n8n node for TOON format parsing and encoding",
     "main": "dist/index.js",
+    "author": "John Paez",
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/johpaz/toon-format-parser-n8n.git"
+    },
     "scripts": {
         "build": "tsc",
         "prepublishOnly": "npm run build"
@@ -18,11 +24,11 @@
         ]
     },
     "dependencies": {
-        "toon-format-parser": "file:.."
+        "toon-format-parser": "^1.1.0"
     },
     "devDependencies": {
         "@types/node": "^18.16.0",
-        "n8n-workflow": "^2.2.1",
+        "n8n-workflow": "^1.17.0",
         "typescript": "^5.3.3"
     },
     "peerDependencies": {
